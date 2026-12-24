@@ -10,6 +10,10 @@ Ein roter Lichtpunkt wandert über acht LEDs und wechselt an beiden Enden die Ri
 
 ![Der aufgebaute Arduino Uno mit Steckbrett und leuchtender LED](docs/aufbau.jpeg)
 
+## Video des Aufbaus
+
+[▶ Lauflicht in Aktion ansehen](docs/demo.mp4.mp4)
+
 ## Aufbau
 
 Für den Nachbau brauchst du einen Arduino Uno, ein USB-Datenkabel, ein Steckbrett, acht rote Standard-LEDs, acht passende Vorwiderstände (z. B. je 220 Ω) und Steckbrücken.
