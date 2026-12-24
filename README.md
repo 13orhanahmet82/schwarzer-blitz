@@ -6,6 +6,10 @@ Ein roter Lichtpunkt wandert über acht LEDs und wechselt an beiden Enden die Ri
 
 [Arduino-Sketch](SchwarzerBlitz/SchwarzerBlitz.ino) · [Schaltplan](docs/schaltung.svg) · [Test der Schaltfolge](tests/lauflicht.cpp)
 
+## Foto des Aufbaus
+
+![Der aufgebaute Arduino Uno mit Steckbrett und leuchtender LED](docs/aufbau.jpeg)
+
 ## Aufbau
 
 Für den Nachbau brauchst du einen Arduino Uno, ein USB-Datenkabel, ein Steckbrett, acht rote Standard-LEDs, acht passende Vorwiderstände (z. B. je 220 Ω) und Steckbrücken.
