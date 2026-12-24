@@ -12,7 +12,7 @@ Ein roter Lichtpunkt wandert über acht LEDs und wechselt an beiden Enden die Ri
 
 ## Video des Aufbaus
 
-[▶ Lauflicht in Aktion ansehen](docs/demo.mp4.mp4)
+[▶ Lauflicht in Aktion ansehen](docs/depo.mp4.mp4)
 
 ## Aufbau
 
