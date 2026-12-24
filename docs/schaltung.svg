@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" font-family="Inter,DejaVu Sans,sans-serif" text-anchor="middle">
+<title>Schwarzer Blitz – Schaltung mit acht LEDs</title>
+<desc>Jeder Ausgang von D2 bis D9 ist über einen eigenen Vorwiderstand mit der Anode einer LED verbunden. Die acht Kathoden liegen gemeinsam an GND.</desc>
+<rect width="1080" height="420" rx="18" fill="#f3f6f7"/>
+<rect x="34" y="24" width="1012" height="87" rx="12" fill="#102736"/>
+<text x="540" y="58" font-size="23" font-weight="bold" fill="#ffffff">Arduino Uno</text>
+<path d="M114 353H968V110" fill="none" stroke="#007977" stroke-width="4"/>
+<circle cx="968" cy="111" r="7" fill="#007977" stroke="#fff" stroke-width="2"/>
+<text x="968" y="94" font-size="18" font-weight="bold" fill="#8de6da">GND</text>
+<text x="540" y="396" font-size="21" font-weight="bold" fill="#007977">Gemeinsame Masse (GND)</text>
+
+<text x="114" y="94" font-size="18" font-weight="bold" fill="#fff">D2</text>
+<g transform="translate(114 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="146" y="182" font-size="16" font-weight="bold" fill="#495f70">R1</text>
+<text x="147" y="311" font-size="16" font-weight="bold" fill="#495f70">L1</text>
+
+<text x="220" y="94" font-size="18" font-weight="bold" fill="#fff">D3</text>
+<g transform="translate(220 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="252" y="182" font-size="16" font-weight="bold" fill="#495f70">R2</text>
+<text x="253" y="311" font-size="16" font-weight="bold" fill="#495f70">L2</text>
+
+<text x="326" y="94" font-size="18" font-weight="bold" fill="#fff">D4</text>
+<g transform="translate(326 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="358" y="182" font-size="16" font-weight="bold" fill="#495f70">R3</text>
+<text x="359" y="311" font-size="16" font-weight="bold" fill="#495f70">L3</text>
+
+<text x="432" y="94" font-size="18" font-weight="bold" fill="#fff">D5</text>
+<g transform="translate(432 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="464" y="182" font-size="16" font-weight="bold" fill="#495f70">R4</text>
+<text x="465" y="311" font-size="16" font-weight="bold" fill="#495f70">L4</text>
+
+<text x="538" y="94" font-size="18" font-weight="bold" fill="#fff">D6</text>
+<g transform="translate(538 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="570" y="182" font-size="16" font-weight="bold" fill="#495f70">R5</text>
+<text x="571" y="311" font-size="16" font-weight="bold" fill="#495f70">L5</text>
+
+<text x="644" y="94" font-size="18" font-weight="bold" fill="#fff">D7</text>
+<g transform="translate(644 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="676" y="182" font-size="16" font-weight="bold" fill="#495f70">R6</text>
+<text x="677" y="311" font-size="16" font-weight="bold" fill="#495f70">L6</text>
+
+<text x="750" y="94" font-size="18" font-weight="bold" fill="#fff">D8</text>
+<g transform="translate(750 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="782" y="182" font-size="16" font-weight="bold" fill="#495f70">R7</text>
+<text x="783" y="311" font-size="16" font-weight="bold" fill="#495f70">L7</text>
+
+<text x="856" y="94" font-size="18" font-weight="bold" fill="#fff">D9</text>
+<g transform="translate(856 0)">
+<path d="M0 111V353" stroke="#102736" stroke-width="3.5"/>
+<circle cy="111" r="7" fill="#102736" stroke="#fff" stroke-width="2"/>
+<rect x="-13" y="146" width="26" height="58" fill="#fff" stroke="#102736" stroke-width="3"/>
+<path d="M-19 249H19L0 281Z" fill="#dc372a" stroke="#102736" stroke-width="3"/>
+<path d="M-21 282H21" stroke="#102736" stroke-width="4"/>
+<path d="M21 255L35 241M31 266L45 252" stroke="#dc372a" stroke-width="3"/>
+<path d="M26 240L39 237L36 250Z M36 251L49 248L46 261Z" fill="#dc372a"/>
+<circle cy="353" r="6" fill="#007977"/>
+</g>
+<text x="888" y="182" font-size="16" font-weight="bold" fill="#495f70">R8</text>
+<text x="889" y="311" font-size="16" font-weight="bold" fill="#495f70">L8</text>
+<text x="58" y="254" font-size="16" font-weight="bold" fill="#495f70">A</text><text x="58" y="289" font-size="16" font-weight="bold" fill="#495f70">K</text></svg>
